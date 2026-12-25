@@ -1,0 +1,7 @@
+/// Transport-independent data foundation entry point.
+module neko.data;
+
+unittest
+{
+    static assert(__traits(compiles, { import neko.data; }));
+}
