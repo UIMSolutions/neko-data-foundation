@@ -1,0 +1,6 @@
+name "neko-data-foundation"
+description "Vendor-independent enterprise data contracts and metadata"
+license "Apache-2.0"
+targetType "library"
+sourcePaths "source"
+importPaths "source"
