@@ -12,3 +12,5 @@ public import neko.data.products;
 public import neko.data.contracts;
 
 public import neko.data.metadata;
+
+public import neko.data.catalog;
