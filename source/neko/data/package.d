@@ -5,3 +5,6 @@ unittest
 {
     static assert(__traits(compiles, { import neko.data; }));
 }
+
+
+public import neko.data.products;
