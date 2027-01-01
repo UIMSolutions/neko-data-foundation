@@ -10,5 +10,6 @@ jobs:
       - uses: dlang-community/setup-dlang@v2
         with:
           compiler: ldc-latest
+      - run: dub test :capabilities --compiler=ldc2 --skip-registry=all
       - run: dub build --compiler=ldc2
       - run: dub test --compiler=ldc2
