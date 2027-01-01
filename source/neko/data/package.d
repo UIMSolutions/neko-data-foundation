@@ -18,3 +18,5 @@ public import neko.data.catalog;
 public import neko.data.classification;
 
 public import neko.data.ownership;
+
+public import neko.data.capabilities;

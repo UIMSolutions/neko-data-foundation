@@ -8,3 +8,11 @@ importPaths "source"
 
 dependency "uim-foundation:core" version="==0.2.0"
 dependency "uim-foundation:errors" version="==0.2.0"
+
+subPackage {
+    name "capabilities"
+    targetType "library"
+    sourcePaths
+    importPaths "source"
+    sourceFiles "source/neko/data/capabilities.d"
+}
